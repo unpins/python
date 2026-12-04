@@ -484,8 +484,10 @@
         programs = [{ name = "python"; aliases = aliasList; }];
       };
       # Custom onefile build → no upstream meta.license to carry. CPython is
-      # under the PSF License (nixpkgs `psfl`, SPDX Python-2.0).
-      license = "Python-2.0";
+      # under the PSF License (SPDX Python-2.0), but `_gdbm` (GNU gdbm,
+      # GPL-3.0-or-later) is linked in on Linux and macOS, so the binary as a
+      # whole is GPL-3.0-or-later.
+      license = "GPL-3.0-or-later";
       # Custom onefile build → no upstream meta.description to carry either.
       description = "CPython interpreter with the entire standard library embedded";
 
