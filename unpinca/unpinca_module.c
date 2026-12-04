@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: MIT */
 /* _unpinca — a tiny CPython builtin module wrapping libunpinca.
  *
  * Statically linked into the interpreter (Modules/Setup), so it works in a

@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: MIT */
 /* libunpinca — unpins' shared native-trust-roots provider.
  *
  * The C analog of rustls-platform-verifier's roots half: hand back the

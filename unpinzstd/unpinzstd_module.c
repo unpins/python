@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: MIT */
 /* _unpinzstd — a tiny CPython builtin that decodes Zstandard frames.
  *
  * Statically linked into the interpreter (Modules/Setup), so it is available

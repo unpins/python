@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: MIT */
 /* libunpinca implementation. See unpinca.h.
  *
  * Path lists and precedence are lifted from the openssl-probe and
