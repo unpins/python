@@ -339,7 +339,8 @@
           base = base.overrideAttrs (old: {
             name = "python-onefile-${suffix}";
             passthru = (old.passthru or { })
-              // { interp = interpDns; pname = "python"; inherit (interp) version; };
+              // { interp = interpDns; pname = "python"; inherit (interp) version;
+                   unpinComponents = [ interpDns ]; };
           });
           embed = {
             man = true;
@@ -451,7 +452,8 @@
           base = base.overrideAttrs (old: {
             name = "python-onefile-windows";
             passthru = (old.passthru or { })
-              // { pname = "python"; inherit (windowsPython) version; };
+              // { pname = "python"; inherit (windowsPython) version;
+                   unpinComponents = [ windowsPython ]; };
           });
           embed = {
             man = true;
