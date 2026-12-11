@@ -279,6 +279,10 @@
                   extraLibs = unpincaLibs;
                 })
               + unpinzstdWireSh;
+            passthru = (old.passthru or { }) // {
+              unpinComponents = (old.passthru.unpinComponents or [ ])
+                ++ lib.optional isDarwin pkgs.buildPackages.cacert;
+            };
           });
 
           # nix-lib's `dnsFallback` option is INERT for this package, and
